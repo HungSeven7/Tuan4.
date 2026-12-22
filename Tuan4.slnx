@@ -1,3 +1,6 @@
 <Solution>
+  <Project Path="BUS/BUS.csproj" Id="bea3bcc0-bcfd-4b30-ba79-f5235f7c5c7c" />
+  <Project Path="ClassLibrary1/DTO.csproj" Id="f59360e1-4994-4485-a022-ba437b502423" />
+  <Project Path="DAL/DAL.csproj" Id="a7b5f9b6-5191-41bf-bebf-8415e1a99ee2" />
   <Project Path="Tuan4/Tuan4.csproj" />
 </Solution>
